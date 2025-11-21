@@ -1,0 +1,152 @@
+/* === RESET & BASE === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  font-family: 'Helvetica Neue', sans-serif;
+  background-color: #121212;
+  color: #ffffff;
+}
+
+/* === CONTAINER === */
+.android-large {
+  width: 100%;
+  height: 100vh;
+  background-color: #121212;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+}
+
+/* === CONTENT BOX === */
+.overlap-group {
+  text-align: center;
+  max-width: 70000px;
+  padding: 500px;
+  border-radius: 12px;
+  background: url('homeimage.jpg') no-repeat center center;
+  background-size: cover;
+  backdrop-filter: blur(2px);
+  display: cover;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* === HEADING === */
+.overlap-group > div {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #000;
+}
+
+/* === PARAGRAPH === */
+.no-fluff-no-filters {
+  font-size: 15px;
+  color: #000000;
+  line-height: 1.6;
+  margin-bottom: 24px;
+  white-space: pre-line;
+}
+
+/* === BUTTON === */
+.button-primary {
+  background-color: #25c16f;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+  transition: background-color 0.3s ease;
+}
+
+.button-primary:hover {
+  background-color: #1ea95c;
+}
+
+
+
+:root {
+  /* Color Palette */
+  --color-primary: #25c16f;
+  --color-primary-hover: #1ea95c;
+  --color-text: #ffffff;
+  --color-subtext: #e0e0e0;
+  --color-bg-dark: #000000;
+  --color-overlay: rgba(0, 0, 0, 0.5);
+
+  /* Typography */
+  --font-base: 'Helvetica Neue', sans-serif;
+  --font-size-heading: 20px;
+  --font-size-body: 14px;
+  --font-weight-bold: 700;
+  --font-weight-normal: 400;
+
+  /* Spacing */
+  --spacing-xs: 8px;
+  --spacing-sm: 16px;
+  --spacing-md: 24px;
+  --spacing-lg: 32px;
+
+  /* Radius & Shadow */
+  --border-radius: 8px;
+  --shadow-md: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Example button utility */
+.button-primary {
+  background-color: var(--color-primary);
+  color: var(--color-text);
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: var(--border-radius);
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+.button-primary:hover {
+  background-color: var(--color-primary-hover);
+}
+
+
+
+
+/* Reset some default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  font-family: 'Helvetica Neue', sans-serif;
+  background-color: #000;
+  color: #fff;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  font-family: inherit;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  background: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+

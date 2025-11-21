@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>maar-kaat - Player</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      background-color: #121212;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .back-button {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      font-size: 24px;
+      color: white;
+      text-decoration: none;
+    }
+
+    .player-wrapper {
+      text-align: center;
+    }
+
+    .album-art {
+      width: 250px;
+      border-radius: 12px;
+      margin-bottom: 16px;
+    }
+
+    .song-title {
+      font-size: 22px;
+      font-weight: bold;
+      margin-bottom: 24px;
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+    }
+
+    .controls button {
+      background: none;
+      border: none;
+      color: white;
+      font-size: 28px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <a href="playlist.html" class="back-button">&#8592;</a>
+
+  <div class="player-wrapper">
+    <img src="pf.jpg" alt="maar-kaat" class="album-art" />
+    <div class="song-title">Maar kaat</div>
+
+    <div class="controls">
+      <button onclick="goToPrevious()">⏮</button>
+      <button onclick="togglePlay()">⏯</button>
+      <button onclick="goToNext()">⏭</button>
+    </div>
+
+    <audio id="audio" src="Maar Kaat.mp3" autoplay></audio>
+  </div>
+
+  <script>
+    const audio = document.getElementById('audio');
+
+    function togglePlay() {
+      if (audio.paused) {
+        audio.play();
+      } else {
+        audio.pause();
+      }
+    }
+
+    function goToPrevious() {
+      window.location.href = "ktmn.html"; // Or previous song page
+    }
+
+    function goToNext() {
+      window.location.href = "kilas.html";
+    }
+
+    audio.addEventListener('ended', () => {
+      goToNext(); // Auto-next when finished
+    });
+  </script>
+
+</body>
+</html>
